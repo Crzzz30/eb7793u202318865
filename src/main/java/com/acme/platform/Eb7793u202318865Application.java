@@ -1,4 +1,4 @@
-package com.acme.platform.eb7793u202318865;
+package com.acme.platform;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
